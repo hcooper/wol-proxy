@@ -1,0 +1,1 @@
+- this is a wake-on-lan proxy project. the code will run on a server which bridges two different networks. clients in one network can have their WoL requests proxied to the 2nd network. it will be written in rust.
